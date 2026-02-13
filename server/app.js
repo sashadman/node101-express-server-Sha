@@ -20,9 +20,10 @@ app.use(express.static(path.join(__dirname, "..", "public")));
 
 //route for data/ we define a route when someone goeas to GET/ data.
 // it responds with status code 200(success) Json data(top Spots)
-app.get("/data", (req, res)=> {
-    res.status(200).json(topSpots);
+app.get("/data", (req, res) => {
+  res.status(200).json(topSpots);
 });
+
 //exporting the app
 module.exports = app; // the test files do const app = require("../app"); if we dont export:
 //tests cannnot access the server, and tests fail
